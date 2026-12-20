@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://curriculo.191-252-92-53.sslip.io/sitemap.xml
