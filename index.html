@@ -189,6 +189,10 @@
       display: flex; align-items: center; justify-content: space-between; gap: 8px;
       margin-bottom: 10px;
     }
+    .btn-link {
+      min-height: 44px; padding: 0 8px; border: 0; background: transparent;
+      color: var(--ct-accent); font-size: 0.86rem; font-weight: 600;
+    }
     .card h2 {
       margin: 0; font-family: var(--ct-font-display); font-size: 1rem;
       color: var(--ct-fg); letter-spacing: -0.01em;
@@ -263,7 +267,7 @@
       background: var(--ct-surface); color: var(--ct-fg);
       border: 1px solid var(--ct-border);
       border-radius: var(--ct-radius-lg) var(--ct-radius-lg) 0 0;
-      padding: 16px;
+      padding: 16px 16px max(16px, env(safe-area-inset-bottom));
       box-shadow: var(--ct-shadow-float);
     }
     @media (min-width: 640px) {
@@ -345,14 +349,17 @@
       </div>
       <button type="button" class="ats-pill" id="btnAtsModal" aria-haspopup="dialog" aria-controls="modalAts">
         <span class="ats-dot" id="atsDot"></span>
-        <span>ATS <span id="atsScorePill">0</span>/100</span>
+        <span id="atsPillText">ATS 0/100</span>
       </button>
     </div>
 
     <div class="workspace">
       <section class="panel no-print" id="panelEdit">
         <div class="card">
-          <div class="card-head"><h2>1. Dados Pessoais</h2></div>
+          <div class="card-head">
+            <h2>1. Dados Pessoais</h2>
+            <button type="button" class="btn-link" id="btnStartExample">Começar de um exemplo</button>
+          </div>
           <div class="grid-2">
             <div><label for="fName">Nome completo</label><input id="fName" placeholder="Ex.: Mariana Souza Lima"></div>
             <div><label for="fRole">Cargo desejado</label><input id="fRole" placeholder="Ex.: Assistente Administrativo"></div>
@@ -417,6 +424,8 @@
   <footer class="no-print">
     <div>Seus dados ficam apenas no seu navegador — nada é enviado para servidores.</div>
     <div class="footer-links">
+      <a href="/modelo-curriculo-primeiro-emprego.html">Guia: Primeiro Emprego</a>
+      <a href="/como-passar-na-gupy-curriculo-ats.html">Guia: Passar na Gupy (ATS)</a>
       <a href="https://energia.191-252-92-53.sslip.io/" target="_blank" rel="noopener">Calculadora de Energia</a>
       <a href="https://somdechuva.com/" target="_blank" rel="noopener">Som de Chuva</a>
     </div>
@@ -575,18 +584,29 @@
       clearTimeout(window._t); window._t = setTimeout(() => el.classList.remove("show"), 2600);
     }
 
-    // Accessible modal helpers
+    // Accessible modal helpers with focus return
+    let lastFocusedEl = null;
+    let clearArmed = false;
     function openModal(id) {
       const m = document.getElementById(id);
       if (!m) return;
+      lastFocusedEl = document.activeElement;
+      clearArmed = false;
+      const clr = document.getElementById("btnClear");
+      if (clr) clr.textContent = "Limpar todos os campos";
       m.classList.add("open");
       document.body.style.overflow = "hidden";
       const closeBtn = m.querySelector("[data-close-modal]");
       if (closeBtn) closeBtn.focus();
     }
     function closeAllModals() {
+      const wasOpen = document.querySelector(".modal-backdrop.open");
       document.querySelectorAll(".modal-backdrop.open").forEach(m => m.classList.remove("open"));
       document.body.style.overflow = "";
+      if (wasOpen && lastFocusedEl && typeof lastFocusedEl.focus === "function") {
+        lastFocusedEl.focus();
+        lastFocusedEl = null;
+      }
     }
     document.querySelectorAll("[data-close-modal]").forEach(b => b.addEventListener("click", closeAllModals));
     document.querySelectorAll(".modal-backdrop").forEach(m => {
@@ -689,15 +709,17 @@
         ${skillsClean ? `<h3 class="cv-sec">Habilidades e Competências</h3><div class="cv-skills">${skillsClean}</div>` : ""}
       `;
 
+      const isEmpty = !((state.name || "").trim() || (state.summary || "").trim() || (state.skills || "").trim());
       const { score, checks } = computeATS();
-      const tone = score >= 85 ? "var(--ct-success)" : score >= 55 ? "var(--ct-warning)" : "var(--ct-danger)";
-      document.getElementById("atsScorePill").textContent = score;
+      const tone = isEmpty ? "var(--ct-fg-faint)" : score >= 85 ? "var(--ct-success)" : score >= 55 ? "var(--ct-warning)" : "var(--ct-danger)";
+      document.getElementById("atsPillText").textContent = isEmpty ? "ATS · Comece" : `ATS ${score}/100`;
       document.getElementById("atsScoreModal").textContent = score;
       document.getElementById("atsDot").style.background = tone;
       const bar = document.getElementById("atsBar");
       bar.style.width = `${score}%`; bar.style.background = tone;
       document.getElementById("atsHint").textContent =
-        score >= 85 ? "Excelente estrutura para sistemas ATS."
+        isEmpty ? "Ainda sem dados — preencha seu nome ou carregue um exemplo pronto para avaliar."
+        : score >= 85 ? "Excelente estrutura para sistemas ATS."
         : score >= 55 ? "Bom caminho — complete os itens pendentes abaixo."
         : "Adicione mais detalhes e números mensuráveis.";
       document.getElementById("atsChecks").innerHTML = checks.map(c =>
@@ -761,6 +783,7 @@
     });
 
     document.getElementById("btnOptions").addEventListener("click", () => openModal("modalOptions"));
+    document.getElementById("btnStartExample").addEventListener("click", () => openModal("modalOptions"));
     document.getElementById("btnAtsModal").addEventListener("click", () => openModal("modalAts"));
 
     document.querySelectorAll("[data-preset]").forEach(btn => {
@@ -772,6 +795,13 @@
     });
 
     document.getElementById("btnClear").addEventListener("click", () => {
+      const btn = document.getElementById("btnClear");
+      if (!clearArmed) {
+        clearArmed = true;
+        btn.textContent = "Confirmar limpeza? (clique novamente)";
+        return;
+      }
+      clearArmed = false;
       state = { name: "", role: "", city: "", phone: "", email: "", link: "", summary: "", exps: [{ role: "", company: "", period: "", bullets: "" }], edus: [{ course: "", school: "", period: "" }], skills: "" };
       saveState(); syncInputsFromState(); closeAllModals();
       showToast("Campos limpos.");
