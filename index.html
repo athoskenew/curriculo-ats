@@ -378,9 +378,10 @@
 
         <div class="card">
           <div class="card-head">
-            <h2>3. Experiência Profissional</h2>
+            <h2>3. Experiência e Projetos</h2>
             <button type="button" class="btn-soft" id="btnAddExp">+ Adicionar</button>
           </div>
+          <p style="margin:0 0 10px;font-size:0.85rem;color:var(--ct-fg-muted)">Inclua empregos, estágios, trabalho voluntário ou projetos reais; identifique corretamente o contexto.</p>
           <div id="expList"></div>
         </div>
 
@@ -427,6 +428,7 @@
       <a href="/modelo-curriculo-primeiro-emprego.html">Guia: Primeiro Emprego</a>
       <a href="/como-passar-na-gupy-curriculo-ats.html">Guia: Passar na Gupy (ATS)</a>
       <a href="/adaptar-curriculo-para-vaga-palavras-chave-ats.html">Guia: Palavras-chave ATS</a>
+      <a href="/como-colocar-trabalho-voluntario-no-curriculo.html">Guia: Trabalho voluntário</a>
       <a href="https://energia.191-252-92-53.sslip.io/" target="_blank" rel="noopener">Calculadora de Energia</a>
       <a href="https://porcento.191-252-92-53.sslip.io/" target="_blank" rel="noopener">Porcento (%)</a>
       <a href="https://somdechuva.com/" target="_blank" rel="noopener">Som de Chuva</a>
@@ -706,7 +708,7 @@
         ${state.role ? `<div class="cv-role">${esc(state.role)}</div>` : ""}
         <div class="cv-contact">${contactParts.join(" | ") || "Cidade, UF | (00) 00000-0000 | email@exemplo.com"}</div>
         ${state.summary ? `<h3 class="cv-sec">Resumo Profissional</h3><p>${esc(state.summary)}</p>` : ""}
-        ${expsHtml ? `<h3 class="cv-sec">Experiência Profissional</h3>${expsHtml}` : ""}
+        ${expsHtml ? `<h3 class="cv-sec">Experiência e Projetos</h3>${expsHtml}` : ""}
         ${edusHtml ? `<h3 class="cv-sec">Formação Acadêmica</h3>${edusHtml}` : ""}
         ${skillsClean ? `<h3 class="cv-sec">Habilidades e Competências</h3><div class="cv-skills">${skillsClean}</div>` : ""}
       `;
@@ -738,7 +740,7 @@
       if (state.summary) lines.push("", "RESUMO PROFISSIONAL", state.summary.trim());
       const validExps = (state.exps || []).filter(e => e.role || e.company || e.bullets);
       if (validExps.length) {
-        lines.push("", "EXPERIÊNCIA PROFISSIONAL");
+        lines.push("", "EXPERIÊNCIA E PROJETOS");
         validExps.forEach(e => {
           lines.push(`${e.role || ""}${e.company ? " — " + e.company : ""}${e.period ? " (" + e.period + ")" : ""}`);
           (e.bullets || "").split("\n").map(l => l.trim()).filter(Boolean).forEach(b => lines.push("- " + b.replace(/^[-•*]\s*/, "")));
