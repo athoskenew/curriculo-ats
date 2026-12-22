@@ -1,19 +1,28 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-kit="curriculo">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Criador de Currículo ATS Grátis em Português — Gerar PDF sem Cadastro</title>
   <meta name="description" content="Crie um currículo simples, profissional e aprovado por sistemas ATS (Gupy, LinkedIn, InfoJobs) em minutos. 100% grátis, sem cadastro, com pontuação ATS e download em PDF.">
-  <link rel="canonical" href="https://curriculo.191-252-92-53.sslip.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Criador de Currículo ATS Grátis em Português — Gerar PDF sem Cadastro">
   <meta property="og:description" content="Monte seu currículo ATS em português com exemplos prontos, pontuação em tempo real e exportação em PDF ou texto puro para Gupy e LinkedIn. Grátis e sem login.">
   <meta property="og:url" content="https://curriculo.191-252-92-53.sslip.io/">
   <meta name="twitter:card" content="summary">
-  <meta name="theme-color" content="#F5F6F8">
-  <script>(function(){var m;try{m=localStorage.getItem('ct-theme')}catch(e){}if(m!=='light'&&m!=='dark')m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.ctTheme=m;var t=document.querySelector('meta[name="theme-color"]');if(t)t.content=m==='dark'?'#1E1F22':'#F5F6F8'})()</script>
-  <link rel="stylesheet" href="/cetrel/tokens.css">
+  <link rel="canonical" href="https://curriculo.191-252-92-53.sslip.io/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/app.js?v=2.0.0" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -59,859 +68,70 @@
     ]
   }
   </script>
-  <style>
-    * { box-sizing: border-box; }
-    html, body {
-      margin: 0; padding: 0;
-      background: var(--ct-bg);
-      color: var(--ct-fg);
-      font-family: var(--ct-font);
-      line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
-    a { color: var(--ct-accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
-    /* Compact Cetrel Header (<= 56px) */
-    .topbar {
-      position: sticky; top: 0; z-index: 20;
-      background: var(--ct-surface);
-      border-bottom: 1px solid var(--ct-border);
-      padding: 6px 12px;
-    }
-    .topbar-inner {
-      max-width: 1180px; margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      min-height: 44px;
-    }
-    .brand { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
-    .brand h1 {
-      font-family: var(--ct-font-serif);
-      font-size: 1.12rem; font-weight: 700; margin: 0;
-      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-      color: var(--ct-fg);
-    }
-    .brand-tag {
-      display: none; font-size: 0.78rem; color: var(--ct-fg-muted);
-      background: var(--ct-surface-2); border: 1px solid var(--ct-border);
-      padding: 2px 8px; border-radius: 99px;
-    }
-    @media (min-width: 720px) { .brand-tag { display: inline-block; } }
-
-    .top-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
-
-    button, .btn {
-      min-height: 44px;
-      padding: 0 14px;
-      border-radius: var(--ct-radius-icon);
-      border: 1px solid var(--ct-border);
-      background: var(--ct-surface);
-      color: var(--ct-fg);
-      font-family: var(--ct-font);
-      font-size: 0.9rem;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      transition: background var(--ct-motion), border-color var(--ct-motion);
-    }
-    @media (hover: hover) and (pointer: fine) {
-      button:hover { background: var(--ct-overlay-hover); }
-      .btn-primary:hover { filter: brightness(1.06); background: var(--ct-accent); }
-    }
-    button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
-      outline: none; box-shadow: var(--ct-focus); border-color: var(--ct-accent);
-    }
-    .btn-primary {
-      background: var(--ct-accent);
-      border-color: var(--ct-accent);
-      color: var(--ct-on-accent);
-    }
-    .btn-soft {
-      background: var(--ct-accent-soft);
-      border-color: var(--ct-accent-border);
-      color: var(--ct-accent-ink);
-    }
-    .btn-danger {
-      background: var(--ct-danger-bg);
-      border-color: var(--ct-danger-border);
-      color: var(--ct-danger-fg);
-    }
-    .btn-icon { width: 44px; padding: 0; }
-
-    .container { max-width: 1180px; margin: 0 auto; padding: 10px 12px 24px; }
-
-    /* Single compact utility bar: mobile tabs + ATS score pill */
-    .subbar {
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      margin-bottom: 10px;
-    }
-    .seg {
-      display: inline-grid; grid-template-columns: 1fr 1fr; gap: 4px;
-      background: var(--ct-neutral-bg); padding: 3px; border-radius: 12px;
-      flex: 1; max-width: 240px;
-    }
-    .seg button {
-      min-height: 44px; border: 0; background: transparent; color: var(--ct-fg-muted);
-      border-radius: 9px; padding: 0 10px; font-size: 0.88rem;
-    }
-    .seg button.active {
-      background: var(--ct-surface); color: var(--ct-fg);
-      box-shadow: 0 1px 2px rgb(15 23 42 / .08);
-    }
-    .ats-pill {
-      min-height: 44px; padding: 0 12px; border-radius: 99px;
-      background: var(--ct-surface); border: 1px solid var(--ct-border);
-      font-family: var(--ct-font-display); font-size: 0.86rem; font-weight: 700;
-      color: var(--ct-fg); white-space: nowrap;
-    }
-    .ats-dot { width: 9px; height: 9px; border-radius: 99px; display: inline-block; background: var(--ct-success); }
-
-    .workspace { display: grid; grid-template-columns: 1fr; gap: 16px; align-items: start; }
-    @media (min-width: 960px) {
-      .seg { display: none; }
-      .workspace { grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr); }
-      .panel.hidden-mobile { display: block !important; }
-    }
-    .panel.hidden-mobile { display: none; }
-
-    .card {
-      background: var(--ct-surface);
-      border: 1px solid var(--ct-border);
-      border-radius: var(--ct-radius);
-      padding: 14px;
-      margin-bottom: 12px;
-    }
-    .card-head {
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      margin-bottom: 10px;
-    }
-    .btn-link {
-      min-height: 44px; padding: 0 8px; border: 0; background: transparent;
-      color: var(--ct-accent); font-size: 0.86rem; font-weight: 600;
-    }
-    .card h2 {
-      margin: 0; font-family: var(--ct-font-display); font-size: 1rem;
-      color: var(--ct-fg); letter-spacing: -0.01em;
-    }
-    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 10px; }
-    @media (min-width: 560px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
-
-    label { display: block; font-size: 0.82rem; color: var(--ct-fg-muted); margin-bottom: 4px; font-weight: 600; }
-    input, textarea, select {
-      width: 100%;
-      min-height: 44px;
-      padding: 9px 12px;
-      border-radius: var(--ct-radius-icon);
-      border: 1px solid var(--ct-border-strong);
-      background: var(--ct-surface-2);
-      color: var(--ct-fg);
-      font-size: 16px;
-      font-family: var(--ct-font);
-    }
-    textarea { min-height: 86px; resize: vertical; line-height: 1.45; }
-
-    .item-box {
-      border: 1px solid var(--ct-border);
-      background: var(--ct-surface-2);
-      border-radius: 10px;
-      padding: 12px;
-      margin-bottom: 10px;
-    }
-    .item-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; gap: 8px; }
-    .item-title { font-weight: 700; font-size: 0.88rem; color: var(--ct-accent); }
-
-    /* Resume A4 Preview (always crisp paper white for ATS accuracy) */
-    .preview-sticky { position: sticky; top: 68px; }
-    .sheet {
-      background: #ffffff;
-      color: #0F172A;
-      border: 1px solid var(--ct-border);
-      border-radius: var(--ct-radius);
-      padding: 24px 20px;
-      box-shadow: 0 4px 16px rgb(15 23 42 / .06);
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 13.5px;
-      line-height: 1.45;
-      word-break: break-word;
-    }
-    @media (min-width: 600px) { .sheet { padding: 34px 36px; } }
-    .sheet h2.cv-name { margin: 0; font-size: 20px; color: #0F172A; }
-    .sheet .cv-role { margin: 2px 0 8px; font-size: 14px; font-weight: 700; color: #334155; }
-    .sheet .cv-contact { font-size: 12px; color: #475569; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 2px solid #0F172A; }
-    .sheet h3.cv-sec { margin: 14px 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: #0F172A; border-bottom: 1px solid #CBD5E1; padding-bottom: 3px; }
-    .sheet p { margin: 0 0 8px; }
-    .sheet .cv-entry { margin-bottom: 10px; }
-    .sheet .cv-entry-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px; font-weight: 700; color: #0F172A; }
-    .sheet .cv-entry-sub { font-size: 12.5px; color: #475569; margin-bottom: 4px; }
-    .sheet ul.cv-bullets { margin: 4px 0 0; padding-left: 18px; }
-    .sheet ul.cv-bullets li { margin-bottom: 3px; }
-    .sheet .cv-skills { font-size: 13px; color: #1E293B; }
-
-    /* Cetrel Modal / Bottom Sheet */
-    .modal-backdrop {
-      position: fixed; inset: 0; z-index: 50;
-      background: rgb(15 23 42 / .48);
-      display: none; align-items: flex-end; justify-content: center;
-      padding: 0;
-    }
-    .modal-backdrop.open { display: flex; }
-    @media (min-width: 640px) {
-      .modal-backdrop { align-items: center; padding: 16px; }
-    }
-    .modal-dialog {
-      width: 100%; max-width: 460px; max-height: 85dvh; overflow-y: auto;
-      background: var(--ct-surface); color: var(--ct-fg);
-      border: 1px solid var(--ct-border);
-      border-radius: var(--ct-radius-lg) var(--ct-radius-lg) 0 0;
-      padding: 16px 16px max(16px, env(safe-area-inset-bottom));
-      box-shadow: var(--ct-shadow-float);
-    }
-    @media (min-width: 640px) {
-      .modal-dialog { border-radius: var(--ct-radius-lg); }
-    }
-    .modal-head {
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      padding-bottom: 10px; border-bottom: 1px solid var(--ct-border); margin-bottom: 12px;
-    }
-    .modal-head h3 { margin: 0; font-family: var(--ct-font-display); font-size: 1.05rem; }
-    .modal-section { margin-bottom: 14px; }
-    .modal-section-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ct-fg-muted); font-weight: 700; margin-bottom: 8px; }
-    .preset-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-    .action-stack { display: flex; flex-direction: column; gap: 8px; }
-
-    .bar-bg { height: 8px; background: var(--ct-track); border-radius: 99px; overflow: hidden; margin: 8px 0 12px; }
-    .bar-fill { height: 100%; width: 0%; background: var(--ct-success); transition: width 0.25s ease; }
-    .ats-checks { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.9rem; }
-    .ats-checks li { display: flex; align-items: flex-start; gap: 8px; color: var(--ct-fg-body); }
-    .ats-checks li.ok { color: var(--ct-success-fg); }
-    .ats-checks li.miss { color: var(--ct-warning-fg); }
-
-    .toast {
-      position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
-      background: var(--ct-toast-bg); color: var(--ct-toast-fg);
-      padding: 11px 16px; border-radius: var(--ct-radius-icon);
-      font-size: 0.88rem; font-weight: 600; box-shadow: var(--ct-shadow-float);
-      opacity: 0; pointer-events: none; transition: opacity 0.2s; z-index: 80;
-      max-width: calc(100vw - 24px); text-align: center;
-    }
-    .toast.show { opacity: 1; }
-
-    .faq { margin-top: 24px; }
-    .faq h2 { font-family: var(--ct-font-display); font-size: 1.08rem; margin: 0 0 10px; }
-    .faq details {
-      background: var(--ct-surface); border: 1px solid var(--ct-border);
-      border-radius: var(--ct-radius); padding: 4px 14px; margin-bottom: 8px;
-    }
-    .faq summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
-    .faq details p { margin: 0 0 12px; color: var(--ct-fg-muted); font-size: 0.92rem; }
-
-    footer {
-      margin-top: 28px; border-top: 1px solid var(--ct-border);
-      padding: 16px 12px 28px; text-align: center;
-      color: var(--ct-fg-muted); font-size: 0.86rem;
-    }
-    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 6px; }
-    .footer-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; }
-
-    @media print {
-      @page { size: A4; margin: 14mm; }
-      body { background: #fff !important; color: #000 !important; }
-      .no-print { display: none !important; }
-      .container, .workspace, .preview-sticky { display: block !important; max-width: 100% !important; padding: 0 !important; margin: 0 !important; position: static !important; }
-      .panel.hidden-mobile { display: block !important; }
-      .sheet { box-shadow: none !important; border: 0 !important; border-radius: 0 !important; padding: 0 !important; font-size: 11pt !important; }
-    }
-  
-/* Kit Claro — módulo discreto de navegação cruzada no rodapé */
-.kc-more {
-  max-width: 960px;
-  margin: 0 auto 14px;
-  padding: 14px 16px;
-  border: 1px solid var(--ct-border, #E2E8F0);
-  border-radius: 12px;
-  background: var(--ct-surface-2, #F8FAFC);
-  text-align: left;
-}
-.kc-more__title {
-  margin: 0 0 2px;
-  font-size: 0.92rem;
-  font-weight: 700;
-  color: var(--ct-fg, #0F172A);
-}
-.kc-more__lead {
-  margin: 0 0 8px;
-  font-size: 0.84rem;
-  color: var(--ct-fg-muted, #475569);
-}
-.kc-more__links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  align-items: center;
-}
-.kc-more__links a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  min-width: 44px;
-  padding: 8px 12px;
-  border-radius: 8px;
-  border: 1px solid var(--ct-border, #E2E8F0);
-  background: var(--ct-surface, #FFFFFF);
-  color: var(--ct-accent-ink, #1C3A63);
-  font-size: 0.875rem;
-  font-weight: 600;
-  text-decoration: none;
-}
-.kc-more__links a:hover {
-  border-color: var(--ct-accent, #34609C);
-  background: var(--ct-accent-soft, #EAF1F8);
-}
-.kc-more__links a.kc-more__all {
-  background: transparent;
-  border-color: var(--ct-accent-border, #C5D6E8);
-  color: var(--ct-accent, #34609C);
-}
-.kc-footer-wrap {
-  max-width: 960px;
-  margin: 24px auto 32px;
-  padding: 0 16px;
-}
-@media print {
-  .kc-more, .kc-footer-wrap { display: none !important; }
-}
-
-  </style>
 </head>
 <body>
-  <header class="topbar no-print">
-    <div class="topbar-inner">
-      <div class="brand">
-        <h1>Currículo ATS</h1>
-        <span class="brand-tag">Grátis · Sem cadastro · 100% local</span>
-      </div>
-      <div class="top-actions">
-        <button type="button" class="btn-primary" id="btnPrint">Baixar PDF</button>
-        <button type="button" class="btn-icon" id="btnOptions" aria-label="Opções e modelos prontos" aria-haspopup="dialog" aria-controls="modalOptions">⋯</button>
-      </div>
-    </div>
-  </header>
-
-  <main class="container">
-    <div class="subbar no-print">
-      <div class="seg" role="tablist">
-        <button type="button" class="active" id="tabEdit" role="tab" aria-selected="true">Editar</button>
-        <button type="button" id="tabPreview" role="tab" aria-selected="false">Prévia</button>
-      </div>
-      <button type="button" class="ats-pill" id="btnAtsModal" aria-haspopup="dialog" aria-controls="modalAts">
-        <span class="ats-dot" id="atsDot"></span>
-        <span id="atsPillText">ATS 0/100</span>
-      </button>
-    </div>
-
-    <div class="workspace">
-      <section class="panel no-print" id="panelEdit">
-        <div class="card">
-          <div class="card-head">
-            <h2>1. Dados Pessoais</h2>
-            <button type="button" class="btn-link" id="btnStartExample">Começar de um exemplo</button>
-          </div>
-          <div class="grid-2">
-            <div><label for="fName">Nome completo</label><input id="fName" placeholder="Ex.: Mariana Souza Lima"></div>
-            <div><label for="fRole">Cargo desejado</label><input id="fRole" placeholder="Ex.: Assistente Administrativo"></div>
-            <div><label for="fCity">Cidade e Estado</label><input id="fCity" placeholder="Ex.: São Paulo, SP"></div>
-            <div><label for="fPhone">Telefone / WhatsApp</label><input id="fPhone" placeholder="Ex.: (11) 99999-0000"></div>
-            <div><label for="fEmail">E-mail profissional</label><input id="fEmail" type="email" placeholder="Ex.: mariana.lima@email.com"></div>
-            <div><label for="fLink">LinkedIn ou Portfólio</label><input id="fLink" placeholder="Ex.: linkedin.com/in/marianalima"></div>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-head"><h2>2. Resumo Profissional</h2></div>
-          <label for="fSummary">2 a 4 linhas diretas com sua experiência e principais resultados</label>
-          <textarea id="fSummary" placeholder="Profissional com experiência em..."></textarea>
-        </div>
-
-        <div class="card">
-          <div class="card-head">
-            <h2>3. Experiência e Projetos</h2>
-            <button type="button" class="btn-soft" id="btnAddExp">+ Adicionar</button>
-          </div>
-          <p style="margin:0 0 10px;font-size:0.85rem;color:var(--ct-fg-muted)">Inclua empregos, estágios, trabalho voluntário ou projetos reais; identifique corretamente o contexto.</p>
-          <div id="expList"></div>
-        </div>
-
-        <div class="card">
-          <div class="card-head">
-            <h2>4. Formação Acadêmica</h2>
-            <button type="button" class="btn-soft" id="btnAddEdu">+ Adicionar</button>
-          </div>
-          <div id="eduList"></div>
-        </div>
-
-        <div class="card">
-          <div class="card-head"><h2>5. Habilidades e Idiomas</h2></div>
-          <label for="fSkills">Separe por vírgula usando palavras-chave da vaga</label>
-          <textarea id="fSkills" placeholder="Ex.: Excel Avançado, Atendimento ao Cliente, Pacote Office, Inglês Intermediário"></textarea>
-        </div>
-      </section>
-
-      <section class="panel hidden-mobile preview-sticky" id="panelPreview" aria-label="Prévia do currículo em folha A4">
-        <article class="sheet" id="cvSheet"></article>
-      </section>
-    </div>
-
-    <section class="faq no-print">
-      <h2>Perguntas frequentes sobre Currículo ATS</h2>
-      <details>
-        <summary>Por que usar um currículo formato ATS?</summary>
-        <p>Mais de 70% das empresas médias e grandes no Brasil usam softwares ATS (como Gupy, Greenhouse, Lever e Workday) para filtrar candidaturas. O modelo em coluna única com títulos padrão garante 100% de legibilidade sem gráficos ou tabelas que quebram na leitura automática.</p>
-      </details>
-      <details>
-        <summary>Como melhorar minha pontuação ATS?</summary>
-        <p>Inclua palavras-chave exatas da vaga na seção de Habilidades, comece os tópicos de experiência com verbos de ação e sempre adicione números concretos (percentuais, prazos ou volume atendido).</p>
-      </details>
-      <details>
-        <summary>Preciso criar conta ou pagar para baixar o PDF?</summary>
-        <p>Não. O gerador é gratuito, sem marca d'água e sem cadastro. Seus dados ficam salvos apenas no seu navegador.</p>
-      </details>
-    </section>
-  </main>
-
-  <footer class="no-print">
-    <section class="kc-more no-print" aria-label="Mais ferramentas do dia a dia">
-      <h2 class="kc-more__title">Mais ferramentas do dia a dia</h2>
-      <p class="kc-more__lead">Talvez estas também ajudem:</p>
-      <nav class="kc-more__links" aria-label="Ferramentas relacionadas">
-        <a href="https://prazo.191-252-92-53.sslip.io/">Prazo Claro</a>
-        <a href="https://recibo.191-252-92-53.sslip.io/">Recibo Claro</a>
-        <a class="kc-more__all" href="https://kitclaro.191-252-92-53.sslip.io/">Ver todas as ferramentas</a>
-      </nav>
-    </section>
-    <div>Seus dados ficam apenas no seu navegador — nada é enviado para servidores.</div>
-    <div class="footer-links">
-      <a href="/modelo-curriculo-primeiro-emprego.html">Guia: Primeiro Emprego</a>
-      <a href="/como-passar-na-gupy-curriculo-ats.html">Guia: Passar na Gupy (ATS)</a>
-      <a href="/adaptar-curriculo-para-vaga-palavras-chave-ats.html">Guia: Palavras-chave ATS</a>
-      <a href="/como-colocar-trabalho-voluntario-no-curriculo.html">Guia: Trabalho voluntário</a>
-
-<a href="https://somdechuva.com/" target="_blank" rel="noopener">Som de Chuva</a>
-    </div>
-  </footer>
-
-  <!-- Modal: Opções e Modelos Prontos -->
-  <div class="modal-backdrop no-print" id="modalOptions" role="dialog" aria-modal="true" aria-labelledby="modalOptionsTitle">
-    <div class="modal-dialog">
-      <div class="modal-head">
-        <h3 id="modalOptionsTitle">Modelos e opções</h3>
-        <button type="button" class="btn-icon" data-close-modal aria-label="Fechar">✕</button>
-      </div>
-      <div class="modal-section">
-        <div class="modal-section-title">Carregar exemplo pronto</div>
-        <div class="preset-grid">
-          <button type="button" data-preset="primeiro">Primeiro Emprego</button>
-          <button type="button" data-preset="admin">Administrativo</button>
-          <button type="button" data-preset="tech">Tecnologia / Dev</button>
-          <button type="button" data-preset="vendas">Comercial / Vendas</button>
-        </div>
-      </div>
-      <div class="modal-section">
-        <div class="modal-section-title">Ações</div>
-        <div class="action-stack">
-          <button type="button" class="btn-soft" id="btnCopy">Copiar texto puro (Gupy / LinkedIn)</button>
-          <button type="button" id="btnTheme">Alternar tema Claro / Escuro</button>
-          <button type="button" class="btn-danger" id="btnClear">Limpar todos os campos</button>
-        </div>
-      </div>
-    </div>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM10 11h5M10 15h5"/></svg></span><span>Currículo ATS</span></a>
+  <nav aria-label="Principal"><a href="#guias">Guias</a><ct-theme-toggle></ct-theme-toggle></nav>
+</div></header>
+<main id="conteudo" class="wrap">
+<div class="no-print"><div class="intro"><h1>Criador de Currículo ATS</h1><p>Preencha à esquerda, acompanhe a folha à direita e baixe em PDF. Grátis, sem cadastro.</p></div></div>
+<div class="bench">
+  <div class="bench-mode no-print">
+    <ct-segmented id="vista" raised value="edit" label="Editar ou ver a prévia"><option value="edit">Editar</option><option value="preview">Prévia</option></ct-segmented>
+    <button type="button" class="score" id="btnAtsModal" aria-haspopup="dialog"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15"/><circle id="ring" cx="18" cy="18" r="15" pathLength="100" stroke-dasharray="0 100"/></svg><span id="atsPillText">ATS 0/100</span></button>
+    <span class="grow"></span>
+    <ct-button id="btnStartExample" variant="outline" icon="layers">Modelos</ct-button>
+    <ct-button id="btnPrint" variant="primary" raised icon="download">Baixar PDF</ct-button>
   </div>
-
-  <!-- Modal: Diagnóstico ATS -->
-  <div class="modal-backdrop no-print" id="modalAts" role="dialog" aria-modal="true" aria-labelledby="modalAtsTitle">
-    <div class="modal-dialog">
-      <div class="modal-head">
-        <h3 id="modalAtsTitle">Diagnóstico ATS (<span id="atsScoreModal">0</span>/100)</h3>
-        <button type="button" class="btn-icon" data-close-modal aria-label="Fechar">✕</button>
-      </div>
-      <div style="font-size:0.9rem;color:var(--ct-fg-muted)" id="atsHint">Preencha seus dados para otimizar a leitura por robôs.</div>
-      <div class="bar-bg"><div class="bar-fill" id="atsBar"></div></div>
-      <ul class="ats-checks" id="atsChecks"></ul>
-    </div>
+  <div class="split">
+    <section class="form no-print" id="panelEdit">
+      <ct-accordion multiple>
+        <ct-accordion-item heading="Dados pessoais" icon="user" open><div class="stack">
+          <div class="row2"><ct-field id="fName" label="Nome completo" inputmode="text" autocomplete="off" placeholder="Mariana Souza Lima" autocomplete="name"></ct-field><ct-field id="fRole" label="Cargo desejado" inputmode="text" autocomplete="off" placeholder="Assistente Administrativo"></ct-field></div>
+          <div class="row2"><ct-field id="fCity" label="Cidade e estado" inputmode="text" autocomplete="off" placeholder="São Paulo, SP"></ct-field><ct-field id="fPhone" label="Telefone ou WhatsApp" inputmode="tel" autocomplete="off" placeholder="(11) 99999-0000"></ct-field></div>
+          <div class="row2"><ct-field id="fEmail" label="E-mail profissional" inputmode="email" autocomplete="off" placeholder="mariana.lima@email.com"></ct-field><ct-field id="fLink" label="LinkedIn ou portfólio" inputmode="url" autocomplete="off" placeholder="linkedin.com/in/marianalima"></ct-field></div>
+        </div></ct-accordion-item>
+        <ct-accordion-item heading="Resumo profissional" icon="notes" open>
+          <ct-field id="fSummary" label="Sua experiência e principais resultados" help="De 2 a 4 linhas diretas." multiline plain rows="5" placeholder="Profissional com experiência em..."></ct-field>
+        </ct-accordion-item>
+        <ct-accordion-item heading="Experiência e projetos" icon="wallet" open>
+          <p class="hint" style="margin-bottom:14px">Inclua empregos, estágios, trabalho voluntário ou projetos reais; identifique corretamente o contexto.</p>
+          <div id="expList" class="stack"></div>
+          <div class="actions" style="margin-top:14px"><ct-button id="btnAddExp" variant="dashed" size="sm" icon="plus">Adicionar experiência</ct-button></div>
+        </ct-accordion-item>
+        <ct-accordion-item heading="Formação acadêmica" icon="book" open>
+          <div id="eduList" class="stack"></div>
+          <div class="actions" style="margin-top:14px"><ct-button id="btnAddEdu" variant="dashed" size="sm" icon="plus">Adicionar formação</ct-button></div>
+        </ct-accordion-item>
+        <ct-accordion-item heading="Habilidades e idiomas" icon="star" open>
+          <ct-field id="fSkills" label="Habilidades" help="Separe por vírgula, usando palavras-chave da vaga." multiline plain rows="4" placeholder="Excel Avançado, Atendimento ao Cliente, Pacote Office, Inglês Intermediário"></ct-field>
+        </ct-accordion-item>
+      </ct-accordion>
+    </section>
+    <section class="out" id="panelPreview" aria-label="Prévia do currículo em folha A4"><article class="sheet" id="cvSheet"></article></section>
   </div>
-
-  <div class="toast no-print" id="toast" role="status" aria-live="polite"></div>
-
-  <script>
-    const STORAGE_KEY = "curriculo_ats_v1";
-    const PRESETS = {
-      primeiro: {
-        name: "Lucas Ferreira Santos",
-        role: "Jovem Aprendiz / Auxiliar Administrativo",
-        city: "Belo Horizonte, MG",
-        phone: "(31) 98888-1234",
-        email: "lucas.santos@email.com",
-        link: "linkedin.com/in/lucassantos",
-        summary: "Estudante dedicado com facilidade em informática, atendimento ao público e organização de rotinas. Busco minha primeira oportunidade formal para contribuir com agilidade no controle de planilhas, suporte à equipe e aprendizado contínuo.",
-        exps: [
-          {
-            role: "Voluntário de Apoio Administrativo e Eventos",
-            company: "Projeto Comunitário Bairro Novo",
-            period: "Mar/2025 – Atual",
-            bullets: "Organizei planilhas de presença e cadastro de 120 participantes em Excel.\nAtendi visitantes e esclareci dúvidas presenciais e via WhatsApp.\nApoiei a logística de 6 eventos locais reduzindo filas na recepção em 30%."
-          }
-        ],
-        edus: [
-          { course: "Ensino Médio Completo", school: "E.E. João Pinheiro", period: "Concluído em 2025" },
-          { course: "Curso Livre: Excel e Rotinas Administrativas (40h)", school: "Fundação Bradesco", period: "2026" }
-        ],
-        skills: "Excel Intermediário, Pacote Office, Google Planilhas, Atendimento ao Cliente, Organização de Documentos, Comunicação Clara, Digitação Ágil"
-      },
-      admin: {
-        name: "Mariana Oliveira Costa",
-        role: "Assistente Administrativo Financeiro",
-        city: "São Paulo, SP",
-        phone: "(11) 97777-4321",
-        email: "mariana.costa@email.com",
-        link: "linkedin.com/in/marianaocosta",
-        summary: "Profissional com 3 anos de experiência em rotinas administrativas, contas a pagar e receber, emissão de notas fiscais e controle de planilhas. Foco em organização, cumprimento de prazos e redução de retrabalho.",
-        exps: [
-          {
-            role: "Assistente Administrativo",
-            company: "Distribuidora Paulista Ltda.",
-            period: "Fev/2024 – Atual",
-            bullets: "Conciliei contas a pagar e receber de mais de 180 fornecedores mensais com 99% de pontualidade.\nPadronizei planilhas de controle de estoque em Excel, reduzindo o tempo de fechamento semanal em 35%.\nEmiti notas fiscais eletrônicas (NF-e) e atendi clientes corporativos por e-mail e telefone."
-          },
-          {
-            role: "Auxiliar de Escritório",
-            company: "Clínica Vida Plena",
-            period: "Jan/2023 – Jan/2024",
-            bullets: "Organizei prontuários digitais e agendas de 8 profissionais de saúde.\nReduzi faltas em consultas em 20% com confirmações estruturadas via WhatsApp."
-          }
-        ],
-        edus: [
-          { course: "Tecnólogo em Gestão Financeira", school: "Fatec São Paulo", period: "2022 – 2024" }
-        ],
-        skills: "Excel Avançado (PROCV, Tabela Dinâmica), Contas a Pagar e Receber, Emissão de NF-e, Conciliação Bancária, ERP Totvs/Bling, Atendimento B2B, Organização de Processos"
-      },
-      tech: {
-        name: "Rafael Almeida Nogueira",
-        role: "Desenvolvedor Full Stack Júnior (Node.js / TypeScript)",
-        city: "Curitiba, PR (Remoto)",
-        phone: "(41) 99111-2233",
-        email: "rafael.nogueira@email.com",
-        link: "github.com/rafaelnogueira | linkedin.com/in/rafaelnogueira",
-        summary: "Desenvolvedor Full Stack com 2 anos de prática em aplicações web com TypeScript, React, Node.js e PostgreSQL. Experiência na criação de APIs REST, otimização de performance mobile e entrega contínua com Git e Docker.",
-        exps: [
-          {
-            role: "Desenvolvedor Web Júnior",
-            company: "InovaTech Soluções Digitais",
-            period: "Abr/2024 – Atual",
-            bullets: "Desenvolvi 12 endpoints REST em Node.js e PostgreSQL com testes automatizados e redução de 40% na latência média.\nRefatorei telas responsivas em React e TypeScript elevando a nota de performance mobile de 62 para 94.\nImplementei rotinas de CI no GitHub Actions diminuindo falhas em deploy de produção."
-          }
-        ],
-        edus: [
-          { course: "Análise e Desenvolvimento de Sistemas", school: "UTFPR", period: "2022 – 2025" }
-        ],
-        skills: "TypeScript, JavaScript, Node.js, React, PostgreSQL, SQL, Git, Docker, APIs REST, Testes Automatizados, Linux, Inglês Técnico"
-      },
-      vendas: {
-        name: "Camila Ribeiro Mendes",
-        role: "Consultora Comercial / SDR",
-        city: "Rio de Janeiro, RJ",
-        phone: "(21) 98222-3344",
-        email: "camila.mendes@email.com",
-        link: "linkedin.com/in/camilamendes",
-        summary: "Profissional comercial orientada a metas com experiência em prospecção ativa, qualificação de leads em CRM e negociação consultiva. Histórico consistente acima de 110% da meta trimestral.",
-        exps: [
-          {
-            role: "Consultora de Vendas Internas",
-            company: "Conecta Serviços Empresariais",
-            period: "Jun/2023 – Atual",
-            bullets: "Superou a meta de vendas em 9 dos últimos 12 meses, atingindo média de 118% do objetivo.\nQualifiquei 60+ leads por semana via Pipedrive CRM e WhatsApp Business.\nAumentei a taxa de conversão de propostas em 22% com follow-up estruturado em 3 etapas."
-          }
-        ],
-        edus: [
-          { course: "Bacharelado em Administração", school: "UERJ", period: "2020 – 2024" }
-        ],
-        skills: "Prospecção Ativa, Vendas Consultivas, CRM (Pipedrive, RD Station), Negociação, Follow-up, WhatsApp Business, Gestão de Funil de Vendas, Excel"
-      }
-    };
-
-    let state = loadState();
-    function loadState() {
-      try { const raw = localStorage.getItem(STORAGE_KEY); if (raw) return JSON.parse(raw); } catch (e) {}
-      return JSON.parse(JSON.stringify(PRESETS.admin));
-    }
-    function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {} }
-    function esc(s) {
-      return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-    }
-    function showToast(msg) {
-      const el = document.getElementById("toast");
-      el.textContent = msg; el.classList.add("show");
-      clearTimeout(window._t); window._t = setTimeout(() => el.classList.remove("show"), 2600);
-    }
-
-    // Accessible modal helpers with focus return
-    let lastFocusedEl = null;
-    let clearArmed = false;
-    function openModal(id) {
-      const m = document.getElementById(id);
-      if (!m) return;
-      lastFocusedEl = document.activeElement;
-      clearArmed = false;
-      const clr = document.getElementById("btnClear");
-      if (clr) clr.textContent = "Limpar todos os campos";
-      m.classList.add("open");
-      document.body.style.overflow = "hidden";
-      const closeBtn = m.querySelector("[data-close-modal]");
-      if (closeBtn) closeBtn.focus();
-    }
-    function closeAllModals() {
-      const wasOpen = document.querySelector(".modal-backdrop.open");
-      document.querySelectorAll(".modal-backdrop.open").forEach(m => m.classList.remove("open"));
-      document.body.style.overflow = "";
-      if (wasOpen && lastFocusedEl && typeof lastFocusedEl.focus === "function") {
-        lastFocusedEl.focus();
-        lastFocusedEl = null;
-      }
-    }
-    document.querySelectorAll("[data-close-modal]").forEach(b => b.addEventListener("click", closeAllModals));
-    document.querySelectorAll(".modal-backdrop").forEach(m => {
-      m.addEventListener("click", e => { if (e.target === m) closeAllModals(); });
-    });
-    document.addEventListener("keydown", e => { if (e.key === "Escape") closeAllModals(); });
-
-    function syncInputsFromState() {
-      [["fName","name"],["fRole","role"],["fCity","city"],["fPhone","phone"],["fEmail","email"],["fLink","link"],["fSummary","summary"],["fSkills","skills"]]
-        .forEach(([id, k]) => { document.getElementById(id).value = state[k] || ""; });
-      renderExpInputs(); renderEduInputs(); renderPreviewAndScore();
-    }
-
-    function renderExpInputs() {
-      const box = document.getElementById("expList");
-      box.innerHTML = "";
-      (state.exps || []).forEach((item, idx) => {
-        const div = document.createElement("div");
-        div.className = "item-box";
-        div.innerHTML = `
-          <div class="item-head">
-            <span class="item-title">Experiência ${idx + 1}</span>
-            <button type="button" class="btn-danger" data-del-exp="${idx}">Remover</button>
-          </div>
-          <div class="grid-2">
-            <div><label>Cargo</label><input data-exp="${idx}" data-k="role" value="${esc(item.role)}" placeholder="Ex.: Assistente Administrativo"></div>
-            <div><label>Empresa</label><input data-exp="${idx}" data-k="company" value="${esc(item.company)}" placeholder="Ex.: Empresa Ltda."></div>
-          </div>
-          <div style="margin-top:8px"><label>Período</label><input data-exp="${idx}" data-k="period" value="${esc(item.period)}" placeholder="Ex.: Jan/2024 – Atual"></div>
-          <div style="margin-top:8px"><label>Principais atividades e resultados (1 por linha)</label><textarea data-exp="${idx}" data-k="bullets" placeholder="Comece com verbos de ação e inclua números...">${esc(item.bullets)}</textarea></div>
-        `;
-        box.appendChild(div);
-      });
-    }
-
-    function renderEduInputs() {
-      const box = document.getElementById("eduList");
-      box.innerHTML = "";
-      (state.edus || []).forEach((item, idx) => {
-        const div = document.createElement("div");
-        div.className = "item-box";
-        div.innerHTML = `
-          <div class="item-head">
-            <span class="item-title">Formação ${idx + 1}</span>
-            <button type="button" class="btn-danger" data-del-edu="${idx}">Remover</button>
-          </div>
-          <div class="grid-2">
-            <div><label>Curso / Grau</label><input data-edu="${idx}" data-k="course" value="${esc(item.course)}" placeholder="Ex.: Administração"></div>
-            <div><label>Instituição</label><input data-edu="${idx}" data-k="school" value="${esc(item.school)}" placeholder="Ex.: Universidade / Senai"></div>
-          </div>
-          <div style="margin-top:8px"><label>Período ou Conclusão</label><input data-edu="${idx}" data-k="period" value="${esc(item.period)}" placeholder="Ex.: Concluído em 2025"></div>
-        `;
-        box.appendChild(div);
-      });
-    }
-
-    function computeATS() {
-      const allBullets = (state.exps || []).map(e => e.bullets || "").join("\n");
-      const skillsArr = (state.skills || "").split(",").map(s => s.trim()).filter(Boolean);
-      const checks = [
-        { ok: Boolean(state.name && state.email && state.phone && state.city), pts: 20, label: "Contato completo (nome, cidade, fone, e-mail)" },
-        { ok: (state.summary || "").trim().length >= 70, pts: 15, label: "Resumo profissional objetivo (70+ caracteres)" },
-        { ok: (state.exps || []).some(e => e.role && e.company), pts: 20, label: "Experiência ou projeto com cargo e empresa" },
-        { ok: /(reduz|aument|organiz|desenvolv|gerenc|lider|atend|padroniz|implement|criei|otimiz|concili|super|qualifiq|emiti|coord|apoi|entreg)/i.test(allBullets + " " + (state.summary || "")), pts: 15, label: "Verbos de ação nas conquistas" },
-        { ok: /\d+/.test(allBullets), pts: 15, label: "Resultados com números ou métricas" },
-        { ok: skillsArr.length >= 5, pts: 15, label: "5 ou mais palavras-chave em Habilidades" }
-      ];
-      return { score: checks.reduce((a, c) => a + (c.ok ? c.pts : 0), 0), checks };
-    }
-
-    function renderPreviewAndScore() {
-      const contactParts = [state.city, state.phone, state.email, state.link].filter(Boolean).map(esc);
-      const expsHtml = (state.exps || []).filter(e => e.role || e.company || e.bullets).map(e => {
-        const bullets = (e.bullets || "").split("\n").map(l => l.trim()).filter(Boolean);
-        return `
-          <div class="cv-entry">
-            <div class="cv-entry-head">
-              <span>${esc(e.role)}${e.company ? " — " + esc(e.company) : ""}</span>
-              <span>${esc(e.period)}</span>
-            </div>
-            ${bullets.length ? `<ul class="cv-bullets">${bullets.map(b => `<li>${esc(b.replace(/^[-•*]\s*/, ""))}</li>`).join("")}</ul>` : ""}
-          </div>
-        `;
-      }).join("");
-      const edusHtml = (state.edus || []).filter(e => e.course || e.school).map(e => `
-        <div class="cv-entry">
-          <div class="cv-entry-head"><span>${esc(e.course)}</span><span>${esc(e.period)}</span></div>
-          ${e.school ? `<div class="cv-entry-sub">${esc(e.school)}</div>` : ""}
-        </div>
-      `).join("");
-      const skillsClean = (state.skills || "").split(",").map(s => s.trim()).filter(Boolean).map(esc).join(" • ");
-
-      document.getElementById("cvSheet").innerHTML = `
-        <h2 class="cv-name">${esc(state.name || "Seu Nome Completo")}</h2>
-        ${state.role ? `<div class="cv-role">${esc(state.role)}</div>` : ""}
-        <div class="cv-contact">${contactParts.join(" | ") || "Cidade, UF | (00) 00000-0000 | email@exemplo.com"}</div>
-        ${state.summary ? `<h3 class="cv-sec">Resumo Profissional</h3><p>${esc(state.summary)}</p>` : ""}
-        ${expsHtml ? `<h3 class="cv-sec">Experiência e Projetos</h3>${expsHtml}` : ""}
-        ${edusHtml ? `<h3 class="cv-sec">Formação Acadêmica</h3>${edusHtml}` : ""}
-        ${skillsClean ? `<h3 class="cv-sec">Habilidades e Competências</h3><div class="cv-skills">${skillsClean}</div>` : ""}
-      `;
-
-      const isEmpty = !((state.name || "").trim() || (state.summary || "").trim() || (state.skills || "").trim());
-      const { score, checks } = computeATS();
-      const tone = isEmpty ? "var(--ct-fg-faint)" : score >= 85 ? "var(--ct-success)" : score >= 55 ? "var(--ct-warning)" : "var(--ct-danger)";
-      document.getElementById("atsPillText").textContent = isEmpty ? "ATS · Comece" : `ATS ${score}/100`;
-      document.getElementById("atsScoreModal").textContent = score;
-      document.getElementById("atsDot").style.background = tone;
-      const bar = document.getElementById("atsBar");
-      bar.style.width = `${score}%`; bar.style.background = tone;
-      document.getElementById("atsHint").textContent =
-        isEmpty ? "Ainda sem dados — preencha seu nome ou carregue um exemplo pronto para avaliar."
-        : score >= 85 ? "Excelente estrutura para sistemas ATS."
-        : score >= 55 ? "Bom caminho — complete os itens pendentes abaixo."
-        : "Adicione mais detalhes e números mensuráveis.";
-      document.getElementById("atsChecks").innerHTML = checks.map(c =>
-        `<li class="${c.ok ? "ok" : "miss"}"><span>${c.ok ? "✓" : "•"}</span><span>${esc(c.label)}</span></li>`
-      ).join("");
-    }
-
-    function buildPlainText() {
-      const lines = [];
-      if (state.name) lines.push(state.name.toUpperCase());
-      if (state.role) lines.push(state.role);
-      const contact = [state.city, state.phone, state.email, state.link].filter(Boolean).join(" | ");
-      if (contact) lines.push(contact);
-      if (state.summary) lines.push("", "RESUMO PROFISSIONAL", state.summary.trim());
-      const validExps = (state.exps || []).filter(e => e.role || e.company || e.bullets);
-      if (validExps.length) {
-        lines.push("", "EXPERIÊNCIA E PROJETOS");
-        validExps.forEach(e => {
-          lines.push(`${e.role || ""}${e.company ? " — " + e.company : ""}${e.period ? " (" + e.period + ")" : ""}`);
-          (e.bullets || "").split("\n").map(l => l.trim()).filter(Boolean).forEach(b => lines.push("- " + b.replace(/^[-•*]\s*/, "")));
-        });
-      }
-      const validEdus = (state.edus || []).filter(e => e.course || e.school);
-      if (validEdus.length) {
-        lines.push("", "FORMAÇÃO ACADÊMICA");
-        validEdus.forEach(e => lines.push(`${e.course || ""}${e.school ? " — " + e.school : ""}${e.period ? " (" + e.period + ")" : ""}`));
-      }
-      if (state.skills) lines.push("", "HABILIDADES E COMPETÊNCIAS", state.skills.trim());
-      return lines.join("\n");
-    }
-
-    [["fName","name"],["fRole","role"],["fCity","city"],["fPhone","phone"],["fEmail","email"],["fLink","link"],["fSummary","summary"],["fSkills","skills"]]
-      .forEach(([id, key]) => {
-        document.getElementById(id).addEventListener("input", e => {
-          state[key] = e.target.value; saveState(); renderPreviewAndScore();
-        });
-      });
-
-    document.getElementById("expList").addEventListener("input", e => {
-      const i = e.target.dataset.exp, k = e.target.dataset.k;
-      if (i !== undefined && k) { state.exps[Number(i)][k] = e.target.value; saveState(); renderPreviewAndScore(); }
-    });
-    document.getElementById("expList").addEventListener("click", e => {
-      const i = e.target.dataset.delExp;
-      if (i !== undefined) { state.exps.splice(Number(i), 1); saveState(); renderExpInputs(); renderPreviewAndScore(); }
-    });
-    document.getElementById("eduList").addEventListener("input", e => {
-      const i = e.target.dataset.edu, k = e.target.dataset.k;
-      if (i !== undefined && k) { state.edus[Number(i)][k] = e.target.value; saveState(); renderPreviewAndScore(); }
-    });
-    document.getElementById("eduList").addEventListener("click", e => {
-      const i = e.target.dataset.delEdu;
-      if (i !== undefined) { state.edus.splice(Number(i), 1); saveState(); renderEduInputs(); renderPreviewAndScore(); }
-    });
-
-    document.getElementById("btnAddExp").addEventListener("click", () => {
-      state.exps.push({ role: "", company: "", period: "", bullets: "" }); saveState(); renderExpInputs();
-    });
-    document.getElementById("btnAddEdu").addEventListener("click", () => {
-      state.edus.push({ course: "", school: "", period: "" }); saveState(); renderEduInputs();
-    });
-
-    document.getElementById("btnOptions").addEventListener("click", () => openModal("modalOptions"));
-    document.getElementById("btnStartExample").addEventListener("click", () => openModal("modalOptions"));
-    document.getElementById("btnAtsModal").addEventListener("click", () => openModal("modalAts"));
-
-    document.querySelectorAll("[data-preset]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        state = JSON.parse(JSON.stringify(PRESETS[btn.dataset.preset]));
-        saveState(); syncInputsFromState(); closeAllModals();
-        showToast("Exemplo carregado! Edite com seus dados.");
-      });
-    });
-
-    document.getElementById("btnClear").addEventListener("click", () => {
-      const btn = document.getElementById("btnClear");
-      if (!clearArmed) {
-        clearArmed = true;
-        btn.textContent = "Confirmar limpeza? (clique novamente)";
-        return;
-      }
-      clearArmed = false;
-      state = { name: "", role: "", city: "", phone: "", email: "", link: "", summary: "", exps: [{ role: "", company: "", period: "", bullets: "" }], edus: [{ course: "", school: "", period: "" }], skills: "" };
-      saveState(); syncInputsFromState(); closeAllModals();
-      showToast("Campos limpos.");
-    });
-
-    document.getElementById("btnTheme").addEventListener("click", () => {
-      const next = document.documentElement.dataset.ctTheme === "dark" ? "light" : "dark";
-      document.documentElement.dataset.ctTheme = next;
-      try { localStorage.setItem("ct-theme", next); } catch (e) {}
-      const meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.content = next === "dark" ? "#1E1F22" : "#F5F6F8";
-      closeAllModals();
-      showToast(next === "dark" ? "Tema escuro ativado." : "Tema claro ativado.");
-    });
-
-    document.getElementById("btnPrint").addEventListener("click", () => window.print());
-    document.getElementById("btnCopy").addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(buildPlainText());
-        closeAllModals();
-        showToast("Texto ATS copiado para colar na Gupy ou LinkedIn.");
-      } catch (e) { showToast("Não foi possível copiar automaticamente."); }
-    });
-
-    const tabEdit = document.getElementById("tabEdit"), tabPreview = document.getElementById("tabPreview");
-    const panelEdit = document.getElementById("panelEdit"), panelPreview = document.getElementById("panelPreview");
-    tabEdit.addEventListener("click", () => {
-      tabEdit.classList.add("active"); tabPreview.classList.remove("active");
-      tabEdit.setAttribute("aria-selected", "true"); tabPreview.setAttribute("aria-selected", "false");
-      panelEdit.classList.remove("hidden-mobile"); panelPreview.classList.add("hidden-mobile");
-    });
-    tabPreview.addEventListener("click", () => {
-      tabPreview.classList.add("active"); tabEdit.classList.remove("active");
-      tabPreview.setAttribute("aria-selected", "true"); tabEdit.setAttribute("aria-selected", "false");
-      panelPreview.classList.remove("hidden-mobile"); panelEdit.classList.add("hidden-mobile");
-    });
-
-    syncInputsFromState();
-  </script>
+</div>
+<section class="sec no-print"><h2>Perguntas frequentes sobre currículo ATS</h2><div class="faq">
+  <details class="rules"><summary>Por que usar um currículo formato ATS?</summary><p>Mais de 70% das empresas médias e grandes no Brasil usam softwares ATS (como Gupy, Greenhouse, Lever e Workday) para filtrar candidaturas. O modelo em coluna única com títulos padrão garante 100% de legibilidade sem gráficos ou tabelas que quebram na leitura automática.</p></details>
+  <details class="rules"><summary>Como melhorar minha pontuação ATS?</summary><p>Inclua palavras-chave exatas da vaga na seção de Habilidades, comece os tópicos de experiência com verbos de ação e sempre adicione números concretos (percentuais, prazos ou volume atendido).</p></details>
+  <details class="rules"><summary>Preciso criar conta ou pagar para baixar o PDF?</summary><p>Não. O gerador é gratuito, sem marca d'água e sem cadastro. Seus dados ficam salvos apenas no seu navegador.</p></details>
+</div></section>
+<ct-dialog id="modalOptions" class="no-print" heading="Modelos e opções" icon="layers">
+  <p class="group-title">Carregar exemplo pronto</p>
+  <div class="row2" style="gap:10px"><ct-button variant="soft" block data-preset="primeiro">Primeiro emprego</ct-button><ct-button variant="soft" block data-preset="admin">Administrativo</ct-button><ct-button variant="soft" block data-preset="tech">Tecnologia</ct-button><ct-button variant="soft" block data-preset="vendas">Vendas</ct-button></div>
+  <p class="group-title" style="margin-top:22px">Ações</p>
+  <div class="stack" style="gap:10px"><ct-button id="btnCopy" variant="outline" block icon="copy">Copiar texto puro (Gupy ou LinkedIn)</ct-button><ct-button id="btnClear" variant="danger" block icon="trash">Limpar todos os campos</ct-button></div>
+</ct-dialog>
+<ct-dialog id="modalAts" class="no-print" heading="Diagnóstico ATS" icon="search-check">
+  <p class="ans" style="font-size:40px"><span id="atsScoreModal">0</span>/100</p>
+  <p class="ans-note" id="atsHint" style="margin:6px 0 14px">Preencha seus dados para otimizar a leitura por robôs.</p>
+  <ct-progress id="atsBar" value="0" label="Pontuação ATS" label-hidden></ct-progress>
+  <ul class="ats-checks" id="atsChecks"></ul>
+</ct-dialog>
+<section class="sec no-print" id="guias" aria-labelledby="guias-t"><h2 id="guias-t">Guias de currículo</h2><div class="guides"><a href="/modelo-curriculo-primeiro-emprego.html"><strong>Modelo de Currículo para Primeiro Emprego sem Experiência (2026)</strong></a><a href="/como-passar-na-gupy-curriculo-ats.html"><strong>Como Fazer um Currículo que Passa na Gupy e em Robôs ATS (2026)</strong></a><a href="/adaptar-curriculo-para-vaga-palavras-chave-ats.html"><strong>Como adaptar o currículo para uma vaga usando palavras-chave ATS?</strong></a><a href="/como-colocar-trabalho-voluntario-no-curriculo.html"><strong>Como colocar trabalho voluntário no currículo (com exemplo)</strong></a></div></section>
+</main>
+<footer class="bottom no-print"><div class="wrap"><section aria-label="Mais ferramentas do dia a dia"><h2>Mais ferramentas do dia a dia</h2><nav class="more" aria-label="Ferramentas relacionadas"><a href="https://prazo.191-252-92-53.sslip.io/"><span class="mark" data-kit="prazo" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v14H4zM8 3v4M16 3v4M8.500 13.500l2.500 2.500 4.500-4.500"/></svg></span>Prazo Claro</a><a href="https://recibo.191-252-92-53.sslip.io/"><span class="mark" data-kit="recibo" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 3v18l2.500-1.800L10 21l2-1.800L14 21l2.500-1.800L19 21V3zM9 8h6M9 12.500h6"/></svg></span>Recibo Claro</a><a class="all" href="https://kitclaro.191-252-92-53.sslip.io/">Ver todas as ferramentas</a></nav></section><div class="fine"><span>Seus dados ficam apenas no seu navegador — nada é enviado para servidores</span><nav aria-label="Links úteis"><a href="/modelo-curriculo-primeiro-emprego.html">Guia: Primeiro Emprego</a><a href="/como-passar-na-gupy-curriculo-ats.html">Guia: Passar na Gupy (ATS)</a><a href="/adaptar-curriculo-para-vaga-palavras-chave-ats.html">Guia: Palavras-chave ATS</a><a href="/como-colocar-trabalho-voluntario-no-curriculo.html">Guia: Trabalho voluntário</a><a href="https://somdechuva.com/" target="_blank" rel="noopener">Som de Chuva</a></nav></div></div></footer>
 </body>
 </html>

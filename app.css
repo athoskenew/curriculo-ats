@@ -1,0 +1,41 @@
+/* Currículo ATS 2.0.0 — só o que esta ferramenta tem de próprio; o comum está em kit.css. */
+.sheet { background: #fff; color: #0F172A; border-radius: 6px; box-shadow: 0 1px 2px rgb(15 23 42 / .12), 0 14px 34px -14px rgb(15 23 42 / .3); overflow-wrap: anywhere; }
+
+.line-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 36px; margin-bottom: 6px; }
+.line-head .group-title { margin: 0; }
+
+:root { --wide: 1220px; }
+.split { grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); align-items: stretch; }
+.form { padding: 20px; }
+.out { padding: 24px; }
+#cvSheet { position: sticky; top: 84px; }
+.grow { flex: 1; }
+#vista { display: none; }
+.score { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 16px 0 8px; border: 1px solid var(--ct-border); border-radius: 999px; background: var(--ct-surface); color: var(--ct-fg); font: 700 15px var(--ct-font-display); cursor: pointer; white-space: nowrap; }
+.score:hover { border-color: var(--k); } .score:focus-visible { outline: none; box-shadow: var(--ct-focus); }
+.score svg { width: 34px; height: 34px; transform: rotate(-90deg); fill: none; stroke: var(--ct-track); stroke-width: 5; }
+.score #ring { stroke-linecap: round; transition: stroke-dasharray .4s; }
+.item-box { padding-bottom: 20px; border-bottom: 1px solid var(--ct-border); }
+.item-box:last-child { border: 0; padding-bottom: 0; }
+.ats-checks { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 12px; font-size: 15px; }
+.ats-checks li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.4; } .ats-checks .ok ct-icon { color: var(--ct-success-fg); } .ats-checks .miss { color: var(--ct-warning-fg); }
+.faq { display: grid; border-top: 1px solid var(--ct-border); max-width: 860px; } .faq .rules { border-bottom: 1px solid var(--ct-border); font-size: 16px; } .faq summary { min-height: 56px; justify-content: space-between; font-size: 17px; } .faq p { padding: 0 0 18px; line-height: 1.65; }
+.sheet { padding: 34px 36px; font: 13.5px/1.45 Arial, Helvetica, sans-serif; }
+.sheet h2, .sheet h3 { font-family: Arial, Helvetica, sans-serif; letter-spacing: 0; color: #0F172A; }
+.sheet .cv-name { font-size: 20px; } .sheet .cv-role { margin: 2px 0 8px; font-size: 14px; font-weight: 700; color: #334155; }
+.sheet .cv-contact { font-size: 12px; color: #475569; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 2px solid #0F172A; }
+.sheet .cv-sec { margin: 14px 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; border-bottom: 1px solid #CBD5E1; padding-bottom: 3px; }
+.sheet p { margin: 0 0 8px; } .cv-entry { margin-bottom: 10px; } .cv-entry-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px; font-weight: 700; }
+.cv-entry-sub { font-size: 12.5px; color: #475569; } .cv-bullets { margin: 4px 0 0; padding-left: 18px; } .cv-bullets li { margin-bottom: 3px; } .cv-skills { font-size: 13px; color: #1E293B; }
+@media (max-width: 900px) {
+  #vista { display: flex; flex: 1 1 170px; width: auto; min-width: 170px; } .split { grid-template-columns: minmax(0, 1fr); } .grow { display: none; }
+  .bench-mode > ct-button { flex: 1 1 130px; } .form { padding: 10px; } .out { padding: 14px; } .sheet { padding: 24px 18px; }
+  @media (max-width: 560px) { .form .row2 { grid-template-columns: minmax(0, 1fr); } }
+  body:not([data-vista="preview"]) #panelPreview { display: none; } body[data-vista="preview"] #panelEdit { display: none; }
+}
+@media print {
+  @page { size: A4; margin: 14mm; }
+  html, body { background: #fff !important; }
+  .wrap { max-width: none; padding: 0; } .bench { border: 0; border-radius: 0; overflow: visible; } .split { display: block; } .out { display: block !important; background: none; padding: 0; }
+  #cvSheet { position: static; box-shadow: none; padding: 0; font-size: 11pt; } .cv-entry { break-inside: avoid; }
+}
